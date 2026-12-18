@@ -1,19 +1,19 @@
 {
-    "version": "1.0.1",
+    "version": "1.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/0xjrr/bigtui/releases/download/v1.0.1/bigtui_1.0.1_windows_amd64.zip",
+            "url": "https://github.com/0xjrr/bigtui/releases/download/v1.4.0/bigtui_1.4.0_windows_amd64.zip",
             "bin": [
                 "bigtui.exe"
             ],
-            "hash": "fd489c480dbb6e4eb38381aa6b7d0856a1ea3b2ee86ed7fd4412576c2a9f8755"
+            "hash": "8c2a957c3406a512e06b75cd7d20c932c24c9ac2baf9a3802e24eb4d003ad769"
         },
         "arm64": {
-            "url": "https://github.com/0xjrr/bigtui/releases/download/v1.0.1/bigtui_1.0.1_windows_arm64.zip",
+            "url": "https://github.com/0xjrr/bigtui/releases/download/v1.4.0/bigtui_1.4.0_windows_arm64.zip",
             "bin": [
                 "bigtui.exe"
             ],
-            "hash": "99f8aa091aa73d0b22300372cd7e16a84620b7fe600a6aec7951adce4bc50da6"
+            "hash": "cf02c87e57c139afc6041e103cd7275a59282e7a23bb2960db5c802902bbb5f3"
         }
     },
     "homepage": "https://github.com/0xjrr/bigtui",
